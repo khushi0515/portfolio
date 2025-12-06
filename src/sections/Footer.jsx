@@ -3,7 +3,7 @@ import { FaXTwitter , FaLinkedin , FaGithub } from "react-icons/fa6"
 import { motion } from "framer-motion";
 
 const socials =[
-{Icon : FaXTwitter , label : "X" , href: "https://x.com/khushibuilds"},
+{Icon : FaXTwitter , label : "X" , href: "https://x.com/KhushiShri87590?t=tZXdkRPE6Ge6WWgD3kBU8g&s=09"},
 {Icon : FaLinkedin , label : "LinkedIn" , href : "https://www.linkedin.com/in/khushi-kumari-90900624b/"},
 {Icon : FaGithub , label : "GitHub" , href: "https://github.com/khushi0515"}
 
